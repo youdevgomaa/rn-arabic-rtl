@@ -107,6 +107,7 @@ test('unmirrored-icon: arrow drawn from an icon library with no mirroring in the
   const [finding] = findingsFor(t, { 'a.tsx': code });
   assert.equal(finding.rule, 'unmirrored-icon');
   assert.equal(finding.severity, 'error');
+  assert.match(finding.message, /same way in both directions/);
   assert.equal(finding.line, 2);
 });
 

@@ -97,8 +97,8 @@ function unmirroredIcons(source) {
   return toFindings(source, matches, ([, name]) => ({
     rule: 'unmirrored-icon',
     severity: 'error',
-    message: `${name} points the wrong way in Arabic: icons never mirror by themselves.`,
-    fix: 'Add transform: [{ scaleX: -1 }] when the app is RTL, best done once in a shared Icon component.',
+    message: `${name} points the same way in both directions, so it is wrong in one of them.`,
+    fix: 'Use the left-to-right icon and add transform: [{ scaleX: -1 }] in RTL, best done once in a shared Icon component.',
   }));
 }
 

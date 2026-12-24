@@ -1,6 +1,6 @@
 {
   "name": "rn-arabic-rtl",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Claude Code skill that finds and fixes Arabic and RTL bugs in React Native and Expo apps.",
   "type": "module",

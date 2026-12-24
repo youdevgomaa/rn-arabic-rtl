@@ -32,7 +32,7 @@ To update: `git -C ~/.claude/skills/rn-arabic-rtl pull`
 |---|---|
 | `rtl-disabled` | RTL is turned off in the Expo config |
 | `no-reload` | `forceRTL` is called, but nothing reloads the app |
-| `unmirrored-icon` | Arrows and chevrons that point the wrong way in Arabic |
+| `unmirrored-icon` | Arrows and chevrons that never mirror, so they are wrong in Arabic or in English |
 | `plural-polyfill` | Arabic plurals that break on iOS |
 | `arabic-plurals` | Missing Arabic plural forms: there are six, not two |
 | `double-flip` | `isRTL ? 'row-reverse' : 'row'`, which undoes the mirroring |

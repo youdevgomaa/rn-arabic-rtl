@@ -20,7 +20,9 @@ else await Updates.reloadAsync();
 **Leave it** if the app asks users to restart by hand. Silent when every `forceRTL` call passes `false`, because the app then mirrors in JS.
 
 ### `unmirrored-icon`
-A left/right arrow or chevron drawn straight from an icon library, in a file that never looks at direction. Icons do not mirror by themselves.
+A left/right arrow or chevron drawn straight from an icon library, in a file that never looks at direction. Icons do not mirror by themselves, so the arrow is wrong in one of the two directions.
+
+Check which one first. In an app built Arabic-first, a back button may use `arrow-forward`: right in Arabic, wrong in English. Change it to `arrow-back` before mirroring, or you break the Arabic side.
 
 ```tsx
 <Feather name={name} style={isRtl && isDirectional(name) ? { transform: [{ scaleX: -1 }] } : undefined} />
