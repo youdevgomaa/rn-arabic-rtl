@@ -57,7 +57,7 @@ Found a false alarm? Open an issue with the line of code.
 
 - [expo-rtl-kit](https://github.com/youdevgomaa/expo-rtl-kit): small helpers for direction, icons, digits and currency
 - [rn-starter-kit-lite](https://github.com/youdevgomaa/rn-starter-kit-lite): free Expo + Supabase starter
-- [Paid React Native kits](https://yoyogomaa.gumroad.com) with Arabic RTL already done
+- [Live demo](https://youdevgomaa.github.io/midnight-lime-demo/): 52 React Native screens with Arabic RTL already done. Source code of all three kits: [$2.50 on Gumroad](https://yoyogomaa.gumroad.com/l/lsqpkn)
 
 ## Development
 
